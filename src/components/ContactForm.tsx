@@ -16,6 +16,7 @@ export default function ContactForm({ content }: { content: ContactContent }) {
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${content.formRecipient}`, {
         method: 'POST',
+        signal: AbortSignal.timeout(15000),
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           _subject: `Discovery Call Request: ${form.interest}`,
@@ -33,6 +34,8 @@ export default function ContactForm({ content }: { content: ContactContent }) {
       setStatus('error')
     }
   }
+
+  const mailto = `mailto:${content.formRecipient}?subject=${encodeURIComponent(`Discovery Call Request: ${form.interest}`)}&body=${encodeURIComponent(`Name: ${form.firstName} ${form.lastName}\nEmail: ${form.email}\nInterested in: ${form.interest}\n\n${form.message}`)}`
 
   if (status === 'success') {
     return (
@@ -79,7 +82,7 @@ export default function ContactForm({ content }: { content: ContactContent }) {
         </div>
         {status === 'error' && (
           <p style={{ color: 'var(--crimson)', fontSize: 13, marginBottom: 12 }}>
-            Something went wrong. Please email us directly at {content.contactItems.find(i => i.label === 'Email')?.value}.
+            We couldn&apos;t send your message. <a href={mailto} style={{ color: 'inherit', fontWeight: 700 }}>Send it by email instead</a> — your answers are already filled in.
           </p>
         )}
         <button className="form-btn" type="submit" disabled={status === 'sending'}>

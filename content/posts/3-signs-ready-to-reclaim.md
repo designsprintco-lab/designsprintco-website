@@ -7,7 +7,7 @@ readTime: "5 min read"
 emoji: "🔥"
 emojiBackground: "rgba(255,69,0,0.06)"
 date: "2026-01-15"
-published: true
+published: false
 ---
 
 ## The Quiet Knowing

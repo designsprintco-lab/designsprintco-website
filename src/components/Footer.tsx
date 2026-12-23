@@ -8,21 +8,21 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
         <div>
           <Link href="/" className="ft-logo">Design<em>Sprint</em><span>Co</span></Link>
           <div className="ft-tagline">"{settings.tagline}"</div>
-          <p className="ft-desc">Career transformation coaching built on design thinking, lived experience, and championship energy.</p>
+          <p className="ft-desc">Speaking, facilitation and leadership coaching for teams people want to be part of.</p>
         </div>
         <div className="ft-col">
-          <h5>Programs</h5>
+          <h5>Work With Me</h5>
           <ul>
-            <li><Link href="/true-self-unpack">The True Self Unpack</Link></li>
-            <li><Link href="/framework">Our Framework</Link></li>
-            <li><Link href="/contact">Corporate Coaching</Link></li>
+            <li><Link href="/programs">Speaking</Link></li>
+            <li><Link href="/programs">Leadership Workshops</Link></li>
+            <li><Link href="/programs">1:1 Coaching</Link></li>
           </ul>
         </div>
         <div className="ft-col">
           <h5>Company</h5>
           <ul>
             <li><Link href="/about">About Anikesh</Link></li>
-            <li><Link href="/testimonials">Client Results</Link></li>
+            <li><Link href="/testimonials">Reviews</Link></li>
             <li><Link href="/blog">Insights</Link></li>
           </ul>
         </div>
@@ -30,9 +30,9 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
           <h5>Connect</h5>
           <ul>
             <li><Link href="/contact">Book a Call</Link></li>
-            <li><a href={settings.linkedIn} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href={settings.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li><a href={`https://${settings.website}`} target="_blank" rel="noopener noreferrer">Live Site</a></li>
+            {settings.linkedIn.startsWith('http') && <li><a href={settings.linkedIn} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>}
+            {settings.instagram.startsWith('http') && <li><a href={settings.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>}
+            <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>
           </ul>
         </div>
       </div>

@@ -14,14 +14,14 @@ export default function ContactForm({ content }: { content: ContactContent }) {
     e.preventDefault()
     setStatus('sending')
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${content.formRecipient}`, {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         signal: AbortSignal.timeout(15000),
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          _subject: `Discovery Call Request: ${form.interest}`,
-          _template: 'table',
-          _captcha: 'false',
+          access_key: content.web3formsKey,
+          subject: `Discovery Call Request: ${form.interest}`,
+          from_name: 'DesignSprintCo website',
           name: `${form.firstName} ${form.lastName}`,
           email: form.email,
           interest: form.interest,
@@ -29,20 +29,20 @@ export default function ContactForm({ content }: { content: ContactContent }) {
         }),
       })
       const data = await res.json()
-      setStatus(res.ok && String(data.success) === 'true' ? 'success' : 'error')
+      setStatus(data.success ? 'success' : 'error')
     } catch {
       setStatus('error')
     }
   }
 
-  const mailto = `mailto:${content.formRecipient}?subject=${encodeURIComponent(`Discovery Call Request: ${form.interest}`)}&body=${encodeURIComponent(`Name: ${form.firstName} ${form.lastName}\nEmail: ${form.email}\nInterested in: ${form.interest}\n\n${form.message}`)}`
+  const mailto = `mailto:${content.email}?subject=${encodeURIComponent(`Discovery Call Request: ${form.interest}`)}&body=${encodeURIComponent(`Name: ${form.firstName} ${form.lastName}\nEmail: ${form.email}\nInterested in: ${form.interest}\n\n${form.message}`)}`
 
   if (status === 'success') {
     return (
       <div className="contact-form-box">
         <div className="form-success">
           <h3>Thank you!</h3>
-          <p>Anikesh will be in touch within 24 hours to schedule your discovery call.</p>
+          <p>I&apos;ll be in touch within 24 hours to arrange your discovery call.</p>
         </div>
       </div>
     )
@@ -56,11 +56,11 @@ export default function ContactForm({ content }: { content: ContactContent }) {
         <div className="form-row">
           <div className="fg">
             <label>First Name</label>
-            <input type="text" placeholder="Anikesh" required value={form.firstName} onChange={e => update('firstName', e.target.value)} />
+            <input type="text" placeholder="First name" required value={form.firstName} onChange={e => update('firstName', e.target.value)} />
           </div>
           <div className="fg">
             <label>Last Name</label>
-            <input type="text" placeholder="Sasmal" required value={form.lastName} onChange={e => update('lastName', e.target.value)} />
+            <input type="text" placeholder="Last name" required value={form.lastName} onChange={e => update('lastName', e.target.value)} />
           </div>
         </div>
         <div className="fg">
@@ -77,8 +77,8 @@ export default function ContactForm({ content }: { content: ContactContent }) {
           </select>
         </div>
         <div className="fg">
-          <label>What&apos;s your biggest challenge right now?</label>
-          <textarea placeholder="Tell me where you're stuck and what you're hoping to change..." required value={form.message} onChange={e => update('message', e.target.value)} />
+          <label>What&apos;s happening in your team right now?</label>
+          <textarea placeholder="What would you like to change?" required value={form.message} onChange={e => update('message', e.target.value)} />
         </div>
         {status === 'error' && (
           <p style={{ color: 'var(--crimson)', fontSize: 13, marginBottom: 12 }}>
@@ -86,7 +86,7 @@ export default function ContactForm({ content }: { content: ContactContent }) {
           </p>
         )}
         <button className="form-btn" type="submit" disabled={status === 'sending'}>
-          {status === 'sending' ? 'Sending...' : 'Book My Discovery Call →'}
+          {status === 'sending' ? 'Sending...' : 'Request My Discovery Call →'}
         </button>
         <p className="form-note">{content.formNote}</p>
       </form>

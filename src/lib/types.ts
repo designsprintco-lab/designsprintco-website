@@ -24,8 +24,11 @@ export interface HomeContent {
   ctaPrimary: string
   ctaSecondary: string
   heroImage: string
-  heroImageCaption: string
+  heroImageAlt: string
   stats: Stat[]
+  signsTitle: string
+  signsIntro: string
+  signs: PositioningCell[]
 }
 
 export interface PositioningCell {
@@ -41,23 +44,26 @@ export interface FrameworkPillar {
   items: string[]
 }
 
+export interface TextBlock {
+  title: string
+  text: string
+}
+
 export interface FrameworkContent {
-  positioning: PositioningCell[]
-  archetype: { title: string; text: string }
+  why: TextBlock
   pillars: FrameworkPillar[]
+  profile: TextBlock
   sessionImage: string
 }
 
-export interface SprintContent {
-  badge: string
-  headline: string[]
-  duration: string
-  description: string
-  image: string
-  forYouIf: string[]
-  outcomesTitle: string
-  outcomes: string[]
-  ctaLabel: string
+export interface ProgramsContent {
+  programName: string
+  intro: string
+  ways: { title: string; subtitle: string; description: string; items: string[] }[]
+  blueprint: TextBlock & { tag: string }
+  phasesTitle: string
+  phasesIntro: string
+  phases: { num: string; title: string; subtitle: string; description: string }[]
 }
 
 export interface ValueItem {
@@ -66,13 +72,7 @@ export interface ValueItem {
   description: string
 }
 
-export interface VoiceWord {
-  word: string
-  description: string
-}
-
 export interface AboutContent {
-  founderInitials: string
   founderPhoto: string
   founderName: string
   founderRole: string
@@ -81,7 +81,8 @@ export interface AboutContent {
   headline: string[]
   paragraphs: string[]
   values: ValueItem[]
-  voiceWords: VoiceWord[]
+  missionTitle: string
+  mission: string
 }
 
 export interface ContactItem {
@@ -99,7 +100,8 @@ export interface ContactContent {
   formSubtitle: string
   formNote: string
   interestOptions: string[]
-  formRecipient: string
+  email: string
+  web3formsKey: string
 }
 
 export interface Testimonial {

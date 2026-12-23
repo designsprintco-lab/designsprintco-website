@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import AnimateIn from '@/components/AnimateIn'
 import PageHero from '@/components/PageHero'
 import { getAboutPage } from '@/lib/content'
 
 export const metadata: Metadata = {
   title: 'About Anikesh',
-  description: 'Anikesh Sasmal — founder of DesignSprintCo, ICG coach, design thinker, and the Wounded Healer. Melbourne-based, globally delivered.',
+  description: 'Anikesh Sasmal is a leadership speaker, facilitator and coach based in Melbourne, and the founder of DesignSprintCo.',
 }
 
 export default function AboutPage() {
@@ -16,7 +17,7 @@ export default function AboutPage() {
       <PageHero
         tag={about.sectionTag}
         title={about.headline.join(' ')}
-        accentWord="Lived It."
+        accentWord="the System"
       />
 
       {/* ABOUT */}
@@ -54,22 +55,13 @@ export default function AboutPage() {
         </AnimateIn>
       </section>
 
-      {/* BRAND VOICE */}
+      {/* WHERE WE'RE HEADING */}
       <section style={{ background: 'var(--deep)' }}>
         <AnimateIn>
-          <div className="s-tag">Brand Voice</div>
-          <h2 className="s-title">How We Show Up</h2>
-          <p className="s-sub">Three words define everything we say, how we say it, and the energy we bring into every room and conversation.</p>
-        </AnimateIn>
-        <AnimateIn>
-          <div className="voice-grid">
-            {about.voiceWords.map(v => (
-              <div key={v.word} className="voice-card">
-                <div className="voice-word">{v.word}</div>
-                <p className="voice-desc">{v.description}</p>
-              </div>
-            ))}
-          </div>
+          <div className="s-tag">DesignSprintCo</div>
+          <h2 className="s-title">{about.missionTitle}</h2>
+          <p className="s-sub" style={{ maxWidth: 640, marginBottom: 32 }}>{about.mission}</p>
+          <Link href="/contact" className="btn-fire">Book a Free Discovery Call →</Link>
         </AnimateIn>
       </section>
     </>

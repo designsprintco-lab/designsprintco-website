@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import AnimateIn from '@/components/AnimateIn'
-import { getHomePage, getSprintPage, getAllTestimonials, getAllPostFrontmatter } from '@/lib/content'
+import { getHomePage, getProgramsPage, getAllTestimonials, getAllPostFrontmatter } from '@/lib/content'
 
 const avatarStyles: Record<string, React.CSSProperties> = {
   crimson: { background: 'rgba(255,69,0,0.15)', color: 'var(--crimson)' },
@@ -10,7 +10,7 @@ const avatarStyles: Record<string, React.CSSProperties> = {
 
 export default function HomePage() {
   const home = getHomePage()
-  const sprint = getSprintPage()
+  const programs = getProgramsPage()
   const testimonials = getAllTestimonials().slice(0, 3)
   const posts = getAllPostFrontmatter().slice(0, 3)
 
@@ -32,7 +32,7 @@ export default function HomePage() {
             <p className="hero-sub">{home.subtitle}</p>
             <div className="cta-row">
               <Link href="/contact" className="btn-fire">{home.ctaPrimary}</Link>
-              <Link href="/true-self-unpack" className="btn-ghost">{home.ctaSecondary} →</Link>
+              <Link href="/programs" className="btn-ghost">{home.ctaSecondary} →</Link>
             </div>
             <div className="stats-bar">
               {home.stats.map(s => (
@@ -45,44 +45,57 @@ export default function HomePage() {
           </div>
           <div className="hero-photo">
             <div className="photo-frame">
-              <img src={home.heroImage} alt="Anikesh smiling in front of a wall of client video calls" />
+              <img src={home.heroImage} alt={home.heroImageAlt} />
             </div>
-            <div className="hero-photo-caption">{home.heroImageCaption}</div>
           </div>
         </div>
         <div className="scroll-hint"><div className="scroll-line" />Scroll to explore</div>
       </section>
 
-      {/* SPRINT TEASER */}
+      {/* SIGNS */}
       <section style={{ background: 'var(--deep)' }}>
         <AnimateIn>
-          <div className="s-tag">Signature Program</div>
-          <div className="sprint-wrapper">
-            <div>
-              <div className="sprint-badge">{sprint.badge}</div>
-              <h2 className="sprint-name">{sprint.headline[0]}<br />{sprint.headline[1]}<br /><span className="cr">{sprint.headline[2]}</span></h2>
-              <p className="sprint-desc" style={{ marginBottom: 32 }}>{sprint.description}</p>
-              <Link href="/true-self-unpack" className="btn-fire">Explore {sprint.badge} →</Link>
-            </div>
-            <div className="sprint-right">
-              <div className="outcomes-title">{sprint.outcomesTitle}</div>
-              {sprint.outcomes.map((o, i) => (
-                <div key={i} className="outcome-item">
-                  <div className="outcome-num">{String(i + 1).padStart(2, '0')}</div>
-                  <div className="outcome-text">{o}</div>
-                </div>
-              ))}
-            </div>
+          <h2 className="s-title">{home.signsTitle}</h2>
+          <p className="s-sub">{home.signsIntro}</p>
+          <div className="pos-grid">
+            {home.signs.map(cell => (
+              <div key={cell.label} className="pos-cell">
+                <div className="pos-label">{cell.label}</div>
+                <div className="pos-text">{cell.text}</div>
+              </div>
+            ))}
+          </div>
+        </AnimateIn>
+      </section>
+
+      {/* WAYS TO WORK */}
+      <section style={{ background: 'var(--obsidian)' }}>
+        <AnimateIn>
+          <div className="s-tag">Work With Me</div>
+          <h2 className="s-title">For One Leader, One Team<br />or the Whole Room</h2>
+          <p className="s-sub">{programs.intro}</p>
+          <div className="fw-grid">
+            {programs.ways.map((w, i) => (
+              <div key={w.title} className="fw-card">
+                <div className="fw-accent" />
+                <div className="fw-pillar">{w.title}</div>
+                <div className="fw-subtitle" style={{ color: ['var(--crimson)', 'var(--amber)', 'var(--gold)'][i] }}>{w.subtitle}</div>
+                <p className="fw-desc" style={{ marginBottom: 0 }}>{w.description}</p>
+              </div>
+            ))}
+          </div>
+          <div style={{ textAlign: 'center', marginTop: 40 }}>
+            <Link href="/programs" className="btn-ghost">See What&apos;s Included →</Link>
           </div>
         </AnimateIn>
       </section>
 
       {/* TESTIMONIALS PREVIEW */}
-      <section style={{ background: 'var(--obsidian)' }}>
+      <section style={{ background: 'var(--deep)' }}>
         <AnimateIn>
-          <div className="s-tag">Client Results</div>
-          <h2 className="s-title">Real Breakthroughs.<br />Real People.</h2>
-          <p className="s-sub">{sprint.badge} works because it's built on lived experience, not theory.</p>
+          <div className="s-tag">Reviews</div>
+          <h2 className="s-title">What People Say</h2>
+          <p className="s-sub">Rated 5.0 from 6 reviews on Google.</p>
         </AnimateIn>
         <AnimateIn>
           <div className="testi-grid">
@@ -101,17 +114,17 @@ export default function HomePage() {
             ))}
           </div>
           <div style={{ textAlign: 'center', marginTop: 40 }}>
-            <Link href="/testimonials" className="btn-ghost">See All Client Results →</Link>
+            <Link href="/testimonials" className="btn-ghost">Read the Reviews →</Link>
           </div>
         </AnimateIn>
       </section>
 
       {/* BLOG PREVIEW */}
-      <section style={{ background: 'var(--deep)' }}>
+      <section style={{ background: 'var(--obsidian)' }}>
         <AnimateIn>
           <div className="s-tag">Insights & Resources</div>
-          <h2 className="s-title">From the Sprint Lab</h2>
-          <p className="s-sub">Practical ideas on career reclamation, identity, and bold living — straight from the coaching floor.</p>
+          <h2 className="s-title">Ideas for Leaders</h2>
+          <p className="s-sub">Practical ideas on culture, leadership and teams people want to be part of.</p>
         </AnimateIn>
         <AnimateIn>
           <div className="blog-grid">
@@ -137,11 +150,11 @@ export default function HomePage() {
       <section style={{ background: 'var(--mid)', borderTop: '1px solid var(--border)', textAlign: 'center' }}>
         <AnimateIn>
           <div className="s-tag" style={{ textAlign: 'center' }}>Ready to Start?</div>
-          <h2 className="s-title" style={{ textAlign: 'center' }}>Book Your Free<br />Discovery Call</h2>
-          <p style={{ fontSize: 16, color: '#666', maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.75 }}>
-            30 minutes. No obligation. Just an honest conversation about where you are and where you could be.
+          <h2 className="s-title" style={{ textAlign: 'center' }}>Let&apos;s Talk About<br />Your Team</h2>
+          <p style={{ fontSize: 16, color: 'var(--sub)', maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.75 }}>
+            A free 45-minute call about what's happening in your team, and the best place to start.
           </p>
-          <Link href="/contact" className="btn-fire">Book Your Free Discovery Call →</Link>
+          <Link href="/contact" className="btn-fire">Book a Free Discovery Call →</Link>
         </AnimateIn>
       </section>
     </>

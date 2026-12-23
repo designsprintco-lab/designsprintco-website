@@ -6,7 +6,7 @@ import { getAllPostFrontmatter } from '@/lib/content'
 
 export const metadata: Metadata = {
   title: 'Insights',
-  description: 'Practical ideas on career reclamation, identity, and bold living — straight from the coaching floor.',
+  description: 'Practical ideas on culture, leadership and teams people want to be part of.',
 }
 
 export default function BlogPage() {
@@ -16,8 +16,8 @@ export default function BlogPage() {
     <>
       <PageHero
         tag="Insights & Resources"
-        title="From the Sprint Lab"
-        subtitle="Practical ideas on career reclamation, identity, and bold living — straight from the coaching floor."
+        title="Ideas for Leaders"
+        subtitle="Practical ideas on culture, leadership and teams people want to be part of."
       />
 
       <section style={{ background: 'var(--obsidian)' }}>

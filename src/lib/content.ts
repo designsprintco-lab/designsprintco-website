@@ -4,7 +4,7 @@ import matter from 'gray-matter'
 import { marked } from 'marked'
 import type {
   SiteSettings, HomeContent, FrameworkContent,
-  SprintContent, AboutContent, ContactContent,
+  ProgramsContent, AboutContent, ContactContent,
   Testimonial, PostFrontmatter, PostData,
 } from './types'
 
@@ -26,8 +26,8 @@ export function getFrameworkPage(): FrameworkContent {
   return readJson('pages/framework.json')
 }
 
-export function getSprintPage(): SprintContent {
-  return readJson('pages/sprint.json')
+export function getProgramsPage(): ProgramsContent {
+  return readJson('pages/programs.json')
 }
 
 export function getAboutPage(): AboutContent {

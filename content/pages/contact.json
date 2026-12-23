@@ -1,20 +1,37 @@
 {
   "sectionTag": "Let's Talk",
-  "headline": ["Book Your Free", "Discovery Call"],
-  "subtitle": "In 45 minutes we'll explore where you are, where you want to be, and whether The True Self Unpack is right for you — starting with your free Mini Metadynamics Profile.",
+  "headline": [
+    "Let's Talk About",
+    "Your Team"
+  ],
+  "subtitle": "Book a free 45-minute discovery call. We'll look at what's happening in your team, what you'd like to change, and the best place to start.",
   "contactItems": [
-    { "icon": "📍", "label": "Location", "value": "Melbourne, Australia · Remote Globally" },
-    { "icon": "📧", "label": "Email", "value": "info@designsprintco.com" },
-    { "icon": "🌐", "label": "Website", "value": "designsprintco.com" },
-    { "icon": "🗓", "label": "Discovery Call — includes Free Mini Metadynamics Profile", "value": "45 mins · No obligation · 100% free" }
+    {
+      "icon": "🗓",
+      "label": "Discovery Call",
+      "value": "45 minutes · Free · No obligation"
+    },
+    {
+      "icon": "📧",
+      "label": "Email",
+      "value": "info@designsprintco.com"
+    },
+    {
+      "icon": "📍",
+      "label": "Location",
+      "value": "Melbourne, Australia · Online worldwide"
+    }
   ],
-  "formTitle": "Start Your Journey",
-  "formSubtitle": "Tell us a little about where you're at — we'll take it from there.",
-  "formNote": "No spam. No pressure. Just a genuine conversation.",
+  "formTitle": "Book Your Discovery Call",
+  "formSubtitle": "Tell me a little about your team and I'll reply within 24 hours.",
+  "formNote": "No pressure. Just a useful conversation.",
   "interestOptions": [
-    "The True Self Unpack",
-    "Discovery Call First — Not Sure Yet",
-    "Corporate / Group Coaching"
+    "A leadership workshop",
+    "A keynote or speaking event",
+    "1:1 leadership coaching",
+    "A Team Blueprint",
+    "Not sure yet"
   ],
-  "formRecipient": "info@designsprintco.com"
+  "email": "info@designsprintco.com",
+  "web3formsKey": "PENDING"
 }

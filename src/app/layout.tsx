@@ -6,8 +6,8 @@ import { getSettings } from '@/lib/content'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.designsprintco.com'),
-  title: { default: 'DesignSprintCo — Transforming Life, One Sprint at a Time', template: '%s | DesignSprintCo' },
-  description: 'Career transformation coaching for mid-career professionals. Built on design thinking, lived experience, and championship energy. Melbourne & Remote.',
+  title: { default: 'DesignSprintCo — Leadership Speaker, Facilitator & Coach', template: '%s | DesignSprintCo' },
+  description: 'Anikesh Sasmal helps executive and business leaders build engaged teams through keynotes, leadership workshops and 1:1 coaching. Melbourne and online.',
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },

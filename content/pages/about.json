@@ -1,23 +1,47 @@
 {
-  "founderInitials": "AS",
   "founderPhoto": "/images/anikesh-headshot-web.jpg",
   "founderName": "Anikesh Sasmal",
-  "founderRole": "Founder & Lead Coach, DesignSprintCo",
-  "chips": ["Wounded Healer", "The Champion", "ICG Coach", "Design Thinker", "Melbourne", "200+ Clients", "Consulting Partner"],
-  "sectionTag": "About DesignSprintCo",
-  "headline": ["We Don't Just Teach", "Transformation.", "We've Lived It."],
+  "founderRole": "Speaker, Facilitator & Leadership Coach · Founder, DesignSprintCo",
+  "chips": [
+    "Certified Professional Coach",
+    "Meta Dynamics Profiler",
+    "Workshop Facilitator",
+    "Toastmasters Leader",
+    "Melbourne"
+  ],
+  "sectionTag": "About Anikesh",
+  "headline": [
+    "I Bring the Energy.",
+    "And the System Behind It."
+  ],
   "paragraphs": [
-    "DesignSprintCo was built on a belief that professional fulfillment and personal identity are deeply intertwined. Our founder lived the paradox — outwardly successful (consulting partner, youngest to travel overseas) while privately navigating real pain.",
-    "That lived experience is our authority. We apply the rigour of design sprint methodology to the most important project you will ever work on — your life and your career."
+    "I've spent 15 years leading in enterprise technology and transformation. For a long time I led the way I'd been taught: push harder, chase the result, be the one who gets it done.",
+    "It got results, but it wore out the people I relied on. What changed everything was leading from my values, and setting up the team to succeed without me in the middle.",
+    "Alongside my corporate career I was a DJ, musician and event producer. That taught me how to read a room, lift its energy and bring people together. I use all of it when I facilitate a leadership team.",
+    "I founded DesignSprintCo to help more leaders build teams people are glad to be part of. When a leader feels safe, they can make the team safe, and that's when people bring their best."
   ],
   "values": [
-    { "icon": "⚡", "title": "Powerful", "description": "Every conversation moves people from where they are to where they need to be." },
-    { "icon": "🎯", "title": "Confident", "description": "We speak with certainty — not arrogance. We know the path because we have walked it ourselves." },
-    { "icon": "🔥", "title": "Leader", "description": "We lead from the front, modelling the transformation we teach." }
+    {
+      "icon": "🤝",
+      "title": "Reliability",
+      "description": "I start and finish on time, and follow up within 24 hours."
+    },
+    {
+      "icon": "🧭",
+      "title": "Integrity",
+      "description": "No pressure and no fake urgency. My word is my word."
+    },
+    {
+      "icon": "🛡️",
+      "title": "Safety",
+      "description": "I lead in a way that lets people bring their best."
+    },
+    {
+      "icon": "⚡",
+      "title": "Energy",
+      "description": "Warm, direct and playful, whatever room I walk into."
+    }
   ],
-  "voiceWords": [
-    { "word": "Powerful", "description": "Your words carry weight. Every conversation moves people from where they are to where they need to be. We speak with intention — nothing is filler." },
-    { "word": "Confident", "description": "We speak with certainty — not arrogance. We know the path because we have walked it ourselves. We project unshakeable belief in our clients even before they feel it." },
-    { "word": "Leader", "description": "We don't coach from the sideline. We lead from the front, modelling the transformation we teach and inspiring people to rise to their full potential." }
-  ]
+  "missionTitle": "Where We're Heading",
+  "mission": "DesignSprintCo is growing into a global speaking, facilitation and training company, helping leaders and teams thrive together rather than at each other's expense."
 }

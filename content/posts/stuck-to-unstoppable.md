@@ -7,7 +7,7 @@ readTime: "6 min read"
 emoji: "🎯"
 emojiBackground: "rgba(255,215,0,0.05)"
 date: "2026-02-20"
-published: true
+published: false
 ---
 
 ## Stuck Is Not a Strategy Problem

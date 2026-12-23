@@ -5,10 +5,10 @@ import { useEffect, useState } from 'react'
 
 const LINKS = [
   { href: '/', label: 'Home' },
-  { href: '/framework', label: 'Framework' },
-  { href: '/true-self-unpack', label: 'The True Self Unpack' },
+  { href: '/framework', label: 'How It Works' },
+  { href: '/programs', label: 'Work With Me' },
   { href: '/about', label: 'About' },
-  { href: '/testimonials', label: 'Results' },
+  { href: '/testimonials', label: 'Reviews' },
   { href: '/blog', label: 'Insights' },
   { href: '/contact', label: 'Contact' },
 ]

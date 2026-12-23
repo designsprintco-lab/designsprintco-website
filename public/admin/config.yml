@@ -49,140 +49,135 @@ collections:
         file: content/pages/home.json
         format: json
         fields:
-          - { label: Eyebrow Text, name: eyebrow, widget: string }
-          - { label: "Headline Line 1 (e.g. Reclaim Your)", name: h1Line1, widget: string }
-          - { label: "Headline Line 2 — Crimson (e.g. Identity.)", name: h1Line2, widget: string }
-          - { label: "Headline Line 3 (e.g. Own Your)", name: h1Line3, widget: string }
-          - { label: "Headline Line 4 — Gradient (e.g. Future.)", name: h1Line4, widget: string }
-          - { label: Subtitle / Subheading, name: subtitle, widget: text }
-          - { label: Primary CTA Button, name: ctaPrimary, widget: string }
-          - { label: Secondary CTA Button, name: ctaSecondary, widget: string }
-          - { label: Hero Photo, name: heroImage, widget: image }
-          - { label: Hero Photo Caption, name: heroImageCaption, widget: string }
-          - label: Stats Bar
+          - { label: "Eyebrow", name: eyebrow, widget: string }
+          - { label: "Headline 1", name: h1Line1, widget: string }
+          - { label: "Headline 2 (red)", name: h1Line2, widget: string }
+          - { label: "Headline 3", name: h1Line3, widget: string }
+          - { label: "Headline 4 (gold)", name: h1Line4, widget: string }
+          - { label: "Subtitle", name: subtitle, widget: text }
+          - { label: "Main button", name: ctaPrimary, widget: string }
+          - { label: "Second button", name: ctaSecondary, widget: string }
+          - { label: "Hero photo", name: heroImage, widget: image }
+          - { label: "Photo description", name: heroImageAlt, widget: string }
+          - label: "Stats"
             name: stats
             widget: list
             fields:
-              - { label: Value, name: value, widget: string }
-              - { label: Label, name: label, widget: string }
+              - { label: "Value", name: value, widget: string }
+              - { label: "Label", name: label, widget: string }
+          - { label: "Signs title", name: signsTitle, widget: string }
+          - { label: "Signs intro", name: signsIntro, widget: text }
+          - label: "Signs"
+            name: signs
+            widget: list
+            fields:
+              - { label: "Label", name: label, widget: string }
+              - { label: "Text", name: text, widget: text }
+
+      - name: programs
+        label: Work With Me Page
+        file: content/pages/programs.json
+        format: json
+        fields:
+          - { label: "Program name", name: programName, widget: string }
+          - { label: "Intro", name: intro, widget: text }
+          - label: "Ways to work"
+            name: ways
+            widget: list
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Subtitle", name: subtitle, widget: string }
+              - { label: "Description", name: description, widget: text }
+              - { label: "Points", name: items, widget: list, field: { label: Point, name: point, widget: string } }
+          - label: "Team Blueprint"
+            name: blueprint
+            widget: object
+            fields:
+              - { label: "Tag", name: tag, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Text", name: text, widget: text }
+          - { label: "Stages title", name: phasesTitle, widget: string }
+          - { label: "Stages intro", name: phasesIntro, widget: text }
+          - label: "Stages"
+            name: phases
+            widget: list
+            fields:
+              - { label: "Number", name: num, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Subtitle", name: subtitle, widget: string }
+              - { label: "Description", name: description, widget: text }
 
       - name: framework
-        label: Framework Page
+        label: How It Works Page
         file: content/pages/framework.json
         format: json
         fields:
-          - label: Positioning Grid (4 cells)
-            name: positioning
-            widget: list
-            fields:
-              - { label: Label, name: label, widget: string }
-              - { label: Text, name: text, widget: text }
-          - label: Archetype Block
-            name: archetype
+          - label: "Why culture first"
+            name: why
             widget: object
             fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Text, name: text, widget: text }
-          - label: DVF Pillars (3 pillars)
+              - { label: "Title", name: title, widget: string }
+              - { label: "Text", name: text, widget: text }
+          - label: "Pillars"
             name: pillars
             widget: list
             fields:
-              - { label: Number, name: num, widget: string }
-              - { label: Pillar Name, name: pillar, widget: string }
-              - { label: Subtitle, name: subtitle, widget: string }
-              - { label: Description, name: description, widget: text }
-              - label: Bullet Points
-                name: items
-                widget: list
-                field: { label: Item, name: item, widget: string }
-          - { label: Session Photo, name: sessionImage, widget: image }
-
-      - name: sprint
-        label: True Self Unpack Page
-        file: content/pages/sprint.json
-        format: json
-        fields:
-          - { label: Badge Text, name: badge, widget: string }
-          - label: Headline Lines (3 lines)
-            name: headline
-            widget: list
-            field: { label: Line, name: line, widget: string }
-          - { label: "Phase Pathway (no fixed duration)", name: duration, widget: string }
-          - { label: Description, name: description, widget: text }
-          - { label: Photo, name: image, widget: image }
-          - label: "This Is For You If... (bullets)"
-            name: forYouIf
-            widget: list
-            field: { label: Point, name: point, widget: string }
-          - { label: Outcomes Section Title, name: outcomesTitle, widget: string }
-          - label: Outcomes List
-            name: outcomes
-            widget: list
-            field: { label: Outcome, name: outcome, widget: string }
-          - { label: CTA Button Label, name: ctaLabel, widget: string }
+              - { label: "Number", name: num, widget: string }
+              - { label: "Name", name: pillar, widget: string }
+              - { label: "Subtitle", name: subtitle, widget: string }
+              - { label: "Description", name: description, widget: text }
+              - { label: "Points", name: items, widget: list, field: { label: Point, name: point, widget: string } }
+          - label: "Meta Dynamics"
+            name: profile
+            widget: object
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Text", name: text, widget: text }
+          - { label: "Photo", name: sessionImage, widget: image }
 
       - name: about
         label: About Page
         file: content/pages/about.json
         format: json
         fields:
-          - { label: Founder Initials (fallback), name: founderInitials, widget: string }
-          - { label: Founder Photo, name: founderPhoto, widget: image }
-          - { label: Founder Name, name: founderName, widget: string }
-          - { label: Founder Role, name: founderRole, widget: string }
-          - label: Credential Chips
-            name: chips
-            widget: list
-            field: { label: Chip Text, name: chip, widget: string }
-          - { label: Section Tag, name: sectionTag, widget: string }
-          - label: Headline Lines
-            name: headline
-            widget: list
-            field: { label: Line, name: line, widget: string }
-          - label: Paragraphs
-            name: paragraphs
-            widget: list
-            field: { label: Paragraph, name: paragraph, widget: text }
-          - label: Values
+          - { label: "Photo", name: founderPhoto, widget: image }
+          - { label: "Name", name: founderName, widget: string }
+          - { label: "Role", name: founderRole, widget: string }
+          - { label: "Credentials", name: chips, widget: list, field: { label: Credential, name: chip, widget: string } }
+          - { label: "Section tag", name: sectionTag, widget: string }
+          - { label: "Headline lines", name: headline, widget: list, field: { label: Line, name: line, widget: string } }
+          - { label: "Paragraphs", name: paragraphs, widget: list, field: { label: Paragraph, name: paragraph, widget: text } }
+          - label: "Values"
             name: values
             widget: list
             fields:
-              - { label: Icon (emoji), name: icon, widget: string }
-              - { label: Title, name: title, widget: string }
-              - { label: Description, name: description, widget: text }
-          - label: Brand Voice Words
-            name: voiceWords
-            widget: list
-            fields:
-              - { label: Word, name: word, widget: string }
-              - { label: Description, name: description, widget: text }
+              - { label: "Icon", name: icon, widget: string }
+              - { label: "Title", name: title, widget: string }
+              - { label: "Description", name: description, widget: text }
+          - { label: "Future title", name: missionTitle, widget: string }
+          - { label: "Future text", name: mission, widget: text }
 
       - name: contact
         label: Contact Page
         file: content/pages/contact.json
         format: json
         fields:
-          - { label: Section Tag, name: sectionTag, widget: string }
-          - label: Headline Lines
-            name: headline
-            widget: list
-            field: { label: Line, name: line, widget: string }
-          - { label: Subtitle, name: subtitle, widget: text }
-          - label: Contact Items
+          - { label: "Section tag", name: sectionTag, widget: string }
+          - { label: "Headline lines", name: headline, widget: list, field: { label: Line, name: line, widget: string } }
+          - { label: "Subtitle", name: subtitle, widget: text }
+          - label: "Contact items"
             name: contactItems
             widget: list
             fields:
-              - { label: Icon (emoji), name: icon, widget: string }
-              - { label: Label, name: label, widget: string }
-              - { label: Value, name: value, widget: string }
-          - { label: Form Title, name: formTitle, widget: string }
-          - { label: Form Subtitle, name: formSubtitle, widget: string }
-          - { label: Form Note, name: formNote, widget: string }
-          - label: Interest Options (dropdown)
-            name: interestOptions
-            widget: list
-            field: { label: Option, name: option, widget: string }
-          - { label: "Form submissions go to this email", name: formRecipient, widget: string }
+              - { label: "Icon", name: icon, widget: string }
+              - { label: "Label", name: label, widget: string }
+              - { label: "Value", name: value, widget: string }
+          - { label: "Form title", name: formTitle, widget: string }
+          - { label: "Form subtitle", name: formSubtitle, widget: string }
+          - { label: "Form note", name: formNote, widget: string }
+          - { label: "Interest options", name: interestOptions, widget: list, field: { label: Option, name: option, widget: string } }
+          - { label: "Backup email", name: email, widget: string }
+          - { label: "Web3Forms access key", name: web3formsKey, widget: string }
 
 # ── Testimonials ──────────────────────────────────────────────────────────────
   - name: testimonials

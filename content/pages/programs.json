@@ -1,0 +1,69 @@
+{
+  "programName": "The Engaged Team Program",
+  "intro": "Start with one keynote, one workshop or one leader. Each one builds a culture your people are glad to be part of.",
+  "ways": [
+    {
+      "title": "Speaking",
+      "subtitle": "For the whole room",
+      "description": "Keynotes for conferences, leadership offsites and company events. High energy, practical, and built around your audience.",
+      "items": [
+        "Your company has a values list. So does everyone who works in it.",
+        "From carrying it alone to moving together",
+        "Which of your values comes first?"
+      ]
+    },
+    {
+      "title": "Leadership Workshops",
+      "subtitle": "For your leadership team",
+      "description": "A facilitated day for up to 10 leaders. You leave with shared values, clear decisions and an action plan your team helped write.",
+      "items": [
+        "A Meta Dynamics profile for every leader",
+        "A full-day session tailored to your team",
+        "A team action plan and a 30-day follow-up"
+      ]
+    },
+    {
+      "title": "1:1 Leadership Coaching",
+      "subtitle": "For one leader",
+      "description": "Private coaching over 3, 6 or 12 months for leaders ready to change how their team works, starting with how they lead it.",
+      "items": [
+        "Your Meta Dynamics profile, unpacked together",
+        "90-minute sessions every fortnight",
+        "Accountability between sessions"
+      ]
+    }
+  ],
+  "blueprint": {
+    "tag": "Not sure where to start?",
+    "title": "Begin With a Team Blueprint",
+    "text": "Every team is different, so we look before we prescribe. I assess what's really going on in your team, then give you a clear plan: what to fix, in what order, and how. It's yours to keep, whether or not we work together afterwards."
+  },
+  "phasesTitle": "The Engaged Team Program",
+  "phasesIntro": "My signature program for leaders and their teams, in four stages.",
+  "phases": [
+    {
+      "num": "01",
+      "title": "Lead From Values",
+      "subtitle": "Culture",
+      "description": "Put your values and your team's side by side, and agree what you all stand for."
+    },
+    {
+      "num": "02",
+      "title": "Build the Structure",
+      "subtitle": "Clarity",
+      "description": "Set clear roles, decisions and goals, so work stops queuing at your desk."
+    },
+    {
+      "num": "03",
+      "title": "Equip the Team",
+      "subtitle": "Practice",
+      "description": "Build the skills, habits and feedback that help people own their results."
+    },
+    {
+      "num": "04",
+      "title": "Bring Your People",
+      "subtitle": "Growth",
+      "description": "Keep your best people by growing the next leaders from within."
+    }
+  ]
+}

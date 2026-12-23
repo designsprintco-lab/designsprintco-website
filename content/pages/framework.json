@@ -1,48 +1,57 @@
 {
-  "positioning": [
-    { "label": "For", "text": "Mid-career professionals who feel trapped in the wrong career or role" },
-    { "label": "Who", "text": "Are stuck, unfulfilled, and disconnected from their true identity" },
-    { "label": "We", "text": "Help them reclaim their identity through a structured coaching journey" },
-    { "label": "So They", "text": "Can step into a career and life they are truly proud of" }
-  ],
-  "archetype": {
-    "title": "Brand Archetype — The Wounded Healer meets The Champion",
-    "text": "Our founder has lived the paradox — outwardly successful while privately navigating real pain. That lived experience is the authority. We don't just teach transformation. We have been through it."
+  "why": {
+    "title": "A Great Team Is a Result",
+    "text": "Leaders often start with targets, new tools or a restructure. But people give their best when they trust the leader, know what matters and enjoy being there. So we start with culture and build the structure on top of it."
   },
   "pillars": [
     {
       "num": "01",
-      "pillar": "Desirability",
-      "subtitle": "The Human Why",
-      "description": "Is there a real need? We start with empathy — identifying the deep human struggle before anything else. Grounded in your Metadynamics Profile, not guesswork.",
+      "pillar": "Lead From Values",
+      "subtitle": "The environment",
+      "description": "What it feels like to work in your team, and what people believe they're part of.",
       "items": [
-        "Empathy mapping & values alignment",
-        "Identifying the real human struggle",
-        "Behavioural patterns & deep motivators"
+        "Your values and your team's values",
+        "A clear, shared direction",
+        "Trust that the leader has their back"
       ]
     },
     {
       "num": "02",
-      "pillar": "Viability",
-      "subtitle": "The Strategic How",
-      "description": "Does it make sense? We evaluate how transformation fits within your long-term goals, values, and life strategy. Sustainable change is the only kind worth making.",
+      "pillar": "Build the Structure",
+      "subtitle": "The set-up",
+      "description": "How the team is organised, so progress doesn't depend on one person.",
       "items": [
-        "Long-term goal & life strategy mapping",
-        "Values alignment & resource audit",
-        "Sustainable transformation design"
+        "Clear roles and decision rights",
+        "Goals people understand and own",
+        "A simple rhythm of meetings"
       ]
     },
     {
       "num": "03",
-      "pillar": "Feasibility",
-      "subtitle": "The Real-World What",
-      "description": "Can we actually do it? We bring ideas to earth with practical roadmaps, clear actions, and real accountability. No fluff — just momentum.",
+      "pillar": "Equip the Team",
+      "subtitle": "The practice",
+      "description": "What people do every week, and whether they have what they need to do it well.",
       "items": [
-        "Practical roadmaps & clear actions",
-        "Real accountability structures",
-        "Sprint-based execution & momentum"
+        "Skills and habits that stick",
+        "Useful, regular feedback",
+        "Accountability without micromanaging"
+      ]
+    },
+    {
+      "num": "04",
+      "pillar": "Bring Your People With You",
+      "subtitle": "The people",
+      "description": "Who's on the team, how they grow, and why they choose to stay.",
+      "items": [
+        "Motivation that fits the person",
+        "Room for quieter voices",
+        "Growing the next leaders"
       ]
     }
   ],
+  "profile": {
+    "title": "It Starts With How You're Wired",
+    "text": "Meta Dynamics profiling measures 41 traits that shape how a person leads, decides and works with others. It gives you and your leaders a shared, practical language, so conversations move from opinion to insight."
+  },
   "sessionImage": "/images/anikesh-framework-session.jpg"
 }

@@ -167,6 +167,8 @@ h1 .gr { background: linear-gradient(90deg, var(--amber), var(--gold)); -webkit-
 .fw-card:nth-child(1) .fw-accent { background: var(--crimson); }
 .fw-card:nth-child(2) .fw-accent { background: var(--amber); }
 .fw-card:nth-child(3) .fw-accent { background: var(--gold); }
+.fw-card:nth-child(4) .fw-accent { background: var(--crimson); }
+.fw-grid.two { grid-template-columns: 1fr 1fr; }
 .fw-num { font-size: 52px; font-weight: 700; color: var(--border); margin-bottom: 20px; line-height: 1; }
 .fw-pillar { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
 .fw-subtitle { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 20px; }
@@ -342,7 +344,7 @@ footer { background: var(--deep); border-top: 1px solid var(--border); padding: 
 
 /* ── Responsive ───────────────────────────────────────────────────────────── */
 @media (max-width: 900px) {
-  .fw-grid, .testi-grid, .voice-grid, .blog-grid, .pos-grid { grid-template-columns: 1fr; }
+  .fw-grid, .fw-grid.two, .testi-grid, .voice-grid, .blog-grid, .pos-grid { grid-template-columns: 1fr; }
   .sprint-wrapper, .about-grid, .contact-grid, .ft-grid { grid-template-columns: 1fr; }
   .hero-with-photo { grid-template-columns: 1fr; }
   .hero-photo { order: -1; max-width: 320px; margin: 0 auto 20px; }

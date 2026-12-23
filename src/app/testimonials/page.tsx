@@ -5,8 +5,8 @@ import PageHero from '@/components/PageHero'
 import { getAllTestimonials } from '@/lib/content'
 
 export const metadata: Metadata = {
-  title: 'Client Results',
-  description: 'Real breakthroughs from real people. Read what DesignSprintCo clients say about The True Self Unpack.',
+  title: 'Reviews',
+  description: 'What people say about webinars and workshops with Anikesh Sasmal.',
 }
 
 const avatarStyles: Record<string, React.CSSProperties> = {
@@ -21,9 +21,9 @@ export default function TestimonialsPage() {
   return (
     <>
       <PageHero
-        tag="Client Results"
-        title="Real Breakthroughs. Real People."
-        subtitle="The True Self Unpack works because it's built on lived experience, not theory. Here's what our clients say."
+        tag="Reviews"
+        title="What People Say"
+        subtitle="Rated 5.0 from 6 reviews on Google. Here are some from recent webinars and workshops."
       />
 
       <section style={{ background: 'var(--obsidian)' }}>
@@ -48,10 +48,10 @@ export default function TestimonialsPage() {
 
       <section style={{ background: 'var(--deep)', textAlign: 'center' }}>
         <AnimateIn>
-          <div className="s-tag" style={{ textAlign: 'center' }}>Your Story Starts Here</div>
-          <h2 className="s-title" style={{ textAlign: 'center' }}>Ready to Write<br />Your Own?</h2>
-          <p style={{ fontSize: 16, color: '#666', maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.75 }}>
-            Book a free 30-minute discovery call and let's explore what's possible for you.
+          <div className="s-tag" style={{ textAlign: 'center' }}>Your Next Step</div>
+          <h2 className="s-title" style={{ textAlign: 'center' }}>Let's Talk About<br />Your Team</h2>
+          <p style={{ fontSize: 16, color: 'var(--sub)', maxWidth: 480, margin: '0 auto 40px', lineHeight: 1.75 }}>
+            Book a free 45-minute discovery call and we'll find the best place to start.
           </p>
           <Link href="/contact" className="btn-fire">Book Your Free Discovery Call →</Link>
         </AnimateIn>

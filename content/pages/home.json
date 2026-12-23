@@ -1,18 +1,46 @@
 {
-  "eyebrow": "Career & Leadership Transformation · Melbourne, AU",
-  "h1Line1": "Reclaim Who",
-  "h1Line2": "You Already Are.",
-  "h1Line3": "Become Who",
-  "h1Line4": "You're Meant To Be.",
-  "subtitle": "For the mid-career professional who already senses there's more — the leader, the earner, the version of you that's been waiting quietly beneath the stress and the stagnation. You don't need to become someone new. You only need to reclaim who you've always been, and build the career and life to finally match.",
-  "ctaPrimary": "Book Your Free Discovery Call",
-  "ctaSecondary": "Explore The True Self Unpack",
-  "heroImage": "/images/anikesh-community.jpg",
-  "heroImageCaption": "200+ lives — one wall of the community behind The True Self Unpack",
+  "eyebrow": "Speaker · Facilitator · Leadership Coach",
+  "h1Line1": "Build a Team",
+  "h1Line2": "People Want",
+  "h1Line3": "to Be",
+  "h1Line4": "Part Of.",
+  "subtitle": "I help executive and business leaders turn a switched-off team into one that's engaged, trusts each other and steps up. Get the culture right and the results follow, without everything running through you.",
+  "ctaPrimary": "Book a Free Discovery Call",
+  "ctaSecondary": "See How We Can Work Together",
+  "heroImage": "/images/anikesh-teaching-energy.jpg",
+  "heroImageAlt": "Anikesh Sasmal facilitating a leadership session at a whiteboard",
   "stats": [
-    { "value": "200+", "label": "Lives Transformed" },
-    { "value": "94%", "label": "Completion Rate" },
-    { "value": "41", "label": "Traits Profiled" },
-    { "value": "4.9★", "label": "Client Satisfaction" }
+    {
+      "value": "15 yrs",
+      "label": "Leading in enterprise"
+    },
+    {
+      "value": "5.0★",
+      "label": "Google rating · 6 reviews"
+    },
+    {
+      "value": "41",
+      "label": "Traits in every leader's profile"
+    }
+  ],
+  "signsTitle": "You Can See It in the Team",
+  "signsIntro": "It rarely shows up as one big problem. It looks like this.",
+  "signs": [
+    {
+      "label": "Energy",
+      "text": "People do what's asked and no more. The spark in the room has gone."
+    },
+    {
+      "label": "Trust",
+      "text": "The team holds back, because they aren't sure who'll stand up for them."
+    },
+    {
+      "label": "Decisions",
+      "text": "Everything waits for your approval, so work slows down around you."
+    },
+    {
+      "label": "People",
+      "text": "Your good people are leaving, or quietly getting ready to."
+    }
   ]
 }
